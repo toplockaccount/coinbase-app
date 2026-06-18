@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Coinbase: Buy Crypto & Stocks",
+    "slug": "WalletApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Coinbase.jpg",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFFFF",
+    "ios": {
+      "bundleIdentifier": "com.amarin123.walletapp",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f25002ea-dc2f-46b0-a474-2b0d9a42809a"
+      }
+    },
+    "owner": "amarin123"
+  }
+}

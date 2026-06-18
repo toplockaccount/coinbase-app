@@ -1,0 +1,162 @@
+
+> walletapp@1.0.0 preweb
+> node scripts/sync-wallet-assets.js
+
+[wallet-assets] profile: 2, balance-card: 3
+
+> walletapp@1.0.0 web
+> expo start --web --port 8084
+
+env: load .env.local
+env: export EXPO_PUBLIC_CMC_API_KEY EXPO_PUBLIC_EODHD_API_KEY
+Starting project at C:\Users\Administrator\Documents\WalletApp
+[wallet-assets] Metro boot — profile: 2, balance-card: 3
+Starting Metro Bundler
+Waiting on http://localhost:8084
+Logs for your project will appear below.
+Web .\index.ts ▓▓▓▓▓▓▓░░░░░░░░░ 47.8% (233/337)
+Web Bundled 5890ms index.ts (880 modules)
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 42ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 39ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 50ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 32ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 126ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Unable to resolve "./src/components/BalanceCardBackgroundPickerModal" from "App.tsx"
+[0m [90m 18 |[39m [36mimport[39m { [33mWalletThemeProvider[39m } [36mfrom[39m [32m'./src/contexts/ThemeContext'[39m[33m;[39m
+ [90m 19 |[39m [36mimport[39m [33mProfileAvatarPickerModal[39m [36mfrom[39m [32m'./src/components/ProfileAvatarPickerModal'[39m[33m;[39m
+[31m[1m>[22m[39m[90m 20 |[39m [36mimport[39m [33mBalanceCardBackgroundPickerModal[39m [36mfrom[39m [32m'./src/components/BalanceCardBackgroundPickerModal'[39m[33m;[39m
+ [90m    |[39m                                               [31m[1m^[22m[39m
+ [90m 21 |[39m [36mimport[39m [33mPinLockScreen[39m [36mfrom[39m [32m'./src/components/PinLockScreen'[39m[33m;[39m
+ [90m 22 |[39m [36mimport[39m [33mRootNavigation[39m [36mfrom[39m [32m'./src/navigation/RootNavigation'[39m[33m;[39m
+ [90m 23 |[39m [36mimport[39m { createWalletTheme[33m,[39m type [33mWalletColorScheme[39m } [36mfrom[39m [32m'./src/theme'[39m[33m;[39m[0m
+
+Import stack:
+
+ App.tsx
+ | import "./src/components/BalanceCardBackgroundPickerModal"
+
+ index.ts
+ | import "./App"
+
+ 
+ | import "./index.ts"
+
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 40ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 44ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 49ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 32ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 44ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 46ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 39ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 41ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 40ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 47ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 40ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+[wallet-assets] Re-synced (balance-card/54e1d64489baf6.gif) — profile: 2, balance-card: 3
+[wallet-assets] Reload the app (press r in terminal) to see new images.
+Unable to resolve "../../assets/balance-card/Totoro.gif" from "src\constants\balanceCardBackgrounds.generated.ts"
+[0m [90m 25 |[39m     id[33m:[39m [32m"Totoro"[39m[33m,[39m
+ [90m 26 |[39m     filename[33m:[39m [32m"Totoro.gif"[39m[33m,[39m
+[31m[1m>[22m[39m[90m 27 |[39m     source[33m:[39m require([32m'../../assets/balance-card/Totoro.gif'[39m)[33m,[39m
+ [90m    |[39m                      [31m[1m^[22m[39m
+ [90m 28 |[39m   }
+ [90m 29 |[39m ][33m;[39m
+ [90m 30 |[39m[0m
+
+Import stack:
+
+ src\constants\balanceCardBackgrounds.generated.ts
+ | import "../../assets/balance-card/Totoro.gif"
+
+ src\services\balanceCardBackgrounds.ts
+ | import "../constants/balanceCardBackgrounds.generated"
+
+ src\contexts\BalanceCardBackgroundContext.tsx
+ | import "../services/balanceCardBackgrounds"
+
+ App.tsx
+ | import "./src/contexts/BalanceCardBackgroundContext"
+
+ index.ts
+ | import "./App"
+
+ 
+ | import "./index.ts"
+
+[wallet-assets] Re-synced (balance-card/Totoro.gif) — profile: 2, balance-card: 2
+[wallet-assets] Reload the app (press r in terminal) to see new images.
+[wallet-assets] Re-synced (balance-card/b236e80c866b.gif) — profile: 2, balance-card: 2
+[wallet-assets] Reload the app (press r in terminal) to see new images.
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 41ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 36ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 38ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 65ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 34ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 45ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 41ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 36ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 119ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 40ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+Web .\index.ts ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 45ms index.ts (1 module)
+ LOG  [web] Logs will appear in the browser console
+[wallet-assets] Re-synced (balance-card/f55f41305a2990d7.gif) — profile: 2, balance-card: 5
+[wallet-assets] Reload the app (press r in terminal) to see new images.
+[wallet-assets] Re-synced (profile/07436cde0f3023a.gif) — profile: 3, balance-card: 5
+[wallet-assets] Reload the app (press r in terminal) to see new images.
+[wallet-assets] Re-synced (profile/219a1c25a12167a.gif) — profile: 4, balance-card: 5
+[wallet-assets] Reload the app (press r in terminal) to see new images.
+[wallet-assets] Re-synced (profile/24f823b8c79d5c17.gif) — profile: 5, balance-card: 5
+[wallet-assets] Reload the app (press r in terminal) to see new images.

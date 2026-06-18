@@ -1,0 +1,6 @@
+env: load .env.local
+env: export EXPO_PUBLIC_CMC_API_KEY EXPO_PUBLIC_EODHD_API_KEY
+Starting project at C:\Users\Administrator\Documents\โปรเจคเเอพ Wallet new\WalletApp
+Starting Metro Bundler
+Waiting on http://localhost:8088
+Logs for your project will appear below.
